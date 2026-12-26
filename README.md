@@ -2,7 +2,7 @@
 
 Paste a text message and an AI model tells you how likely it is to be spam.
 
-**Live demo:** (link added after deployment)
+**Live demo:** https://spam-checker-jxds.onrender.com
 > Hosted on Render's free plan: the first visit after a quiet period can take 30–60 seconds while the app wakes up.
 
 ## How it works
